@@ -8,15 +8,13 @@
 #include <unistd.h>
 #endif
 
-static const char usage[] =
-    "Usage: cross_class_cli [command]\n"
-    "       cross_class_cli <transpiler> <input-file> <output-file>";
+static const char usage[] = "Usage: cross_class_cli [command]";
 
 static const char commands[] =
     "Commands:\n"
     "  -h, --help         Show this help (also shown with no arguments).\n"
     "  -v, --version      Print the CrossClass version.\n"
-    "  list-transpilers   List the available transpilers and their names.\n"
+    "  list-transpilers   List the available language transpilers and their respective commands.\n"
     "  <transpiler> <input-file> <output-file>\n"
     "                     Transpile a class definition to the output file.";
 

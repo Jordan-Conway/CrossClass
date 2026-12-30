@@ -11,15 +11,16 @@
 #include <string.h>
 
 struct Command_Result parse_file_command(int argc, char *argv[]) {
-  if (argc != 3) {
+  if (argc != 4) {
     printf("Usage:\n");
     printf("cross_class_cli <transpiler> <input-file> <output-file>\n");
     exit(1);
   }
 
-  char *transpiler = argv[0];
-  char *input_file = argv[1];
-  char *output_file = argv[2];
+  // argv[0] is the executable name.
+  char *transpiler = argv[1];
+  char *input_file = argv[2];
+  char *output_file = argv[3];
 
   struct Command_Result result = {.status = COMMAND_RESULT_NOT_SET,
                                   .message = ""};
